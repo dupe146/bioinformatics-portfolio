@@ -10,3 +10,4 @@ data/raw/
 *.fq.gz
 *.bam
 *.sam
+**/data/raw/
