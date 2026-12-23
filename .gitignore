@@ -1,0 +1,12 @@
+.DS_Store
+.venv/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+data/raw/
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.bam
+*.sam
