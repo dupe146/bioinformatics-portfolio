@@ -1,6 +1,6 @@
 # Bioinformatics Portfolio
 
-Practical projects in bioinformatics and biological data analysis, built while completing an MSc in Bioinformatics. Each project documents its data source, methods, results and limitations.
+Practical projects in bioinformatics and biological data analysis. Each project documents its data source, methods, results and limitations.
 
 | # | Project | Tools | Status |
 |---|---|---|---|
