@@ -1,0 +1,4 @@
+position,meaning,human,conserved_in_all,residues
+7,Glu7 (mutated to Val in sickle-cell haemoglobin),E,False,Drer:S Ggal:E Ecab:E Btau:E Hsap:E Mmul:E Mmus:A Rnor:A
+64,His64 (distal histidine),H,True,Drer:H Ggal:H Ecab:H Btau:H Hsap:H Mmul:H Mmus:H Rnor:H
+93,"His93 (proximal histidine, binds haem iron)",H,True,Drer:H Ggal:H Ecab:H Btau:H Hsap:H Mmul:H Mmus:H Rnor:H

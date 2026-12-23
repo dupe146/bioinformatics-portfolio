@@ -1,0 +1,9 @@
+species	accession	gene	length_aa	description
+Homo_sapiens	NP_000509.1	HBB	147	hemoglobin subunit beta [Homo sapiens]
+Macaca_mulatta	NP_001157900.1	HBB	147	hemoglobin subunit beta [Macaca mulatta]
+Mus_musculus	NP_001188320.1	Hbb-bs	147	hemoglobin, beta adult s chain [Mus musculus]
+Rattus_norvegicus	NP_942071.2	Hbb-bs	147	hemoglobin, beta adult s chain [Rattus norvegicus]
+Bos_taurus	NP_776342.1	HBB	145	hemoglobin subunit beta [Bos taurus]
+Equus_caballus	NP_001157490.1	HBB	147	hemoglobin subunit beta [Equus caballus]
+Gallus_gallus	NP_990820.1	HBBA	147	hemoglobin subunit beta [Gallus gallus]
+Danio_rerio	NP_001003431.2	hbba2	147	hemoglobin, beta adult 2 [Danio rerio]

@@ -1,0 +1,9 @@
+,Danio_rerio,Gallus_gallus,Equus_caballus,Bos_taurus,Homo_sapiens,Macaca_mulatta,Mus_musculus,Rattus_norvegicus
+Danio_rerio,100.0,53.1,49.0,50.3,49.7,50.3,49.7,48.3
+Gallus_gallus,53.1,100.0,68.0,63.4,69.4,70.1,66.0,65.3
+Equus_caballus,49.0,68.0,100.0,81.4,83.7,83.0,76.2,68.0
+Bos_taurus,50.3,63.4,81.4,100.0,84.1,82.8,73.8,66.2
+Homo_sapiens,49.7,69.4,83.7,84.1,100.0,94.6,80.3,73.5
+Macaca_mulatta,50.3,70.1,83.0,82.8,94.6,100.0,81.6,73.5
+Mus_musculus,49.7,66.0,76.2,73.8,80.3,81.6,100.0,83.0
+Rattus_norvegicus,48.3,65.3,68.0,66.2,73.5,73.5,83.0,100.0
